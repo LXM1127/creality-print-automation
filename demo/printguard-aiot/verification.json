@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "html": "index.html",
+  "gif": "printguard-demo.gif",
+  "gif_bytes": 18627733,
+  "gif_frames": 103,
+  "gif_duration_seconds": 28.43,
+  "auto_demo_final_state": "NORMAL",
+  "desktop_preview": "preview-human-confirm.png",
+  "mobile_preview": "preview-mobile.png",
+  "top_view_preview": "preview-top-view.png",
+  "final_normal_preview": "preview-final-normal.png",
+  "viewport_checks": {
+    "320": true,
+    "736": true,
+    "1024": true,
+    "1440": true
+  },
+  "interaction_flows": {
+    "spaghetti_flow": "HUMAN_CONFIRM -> NORMAL",
+    "filament_flow": "AUTO_STOP",
+    "temperature_flow": "HUMAN_CONFIRM -> STOPPED",
+    "paused_animation_frozen": true
+  },
+  "course_requirements": {
+    "core_components": 3,
+    "interaction_loops": 2,
+    "print_machines": 4,
+    "cameras": 3,
+    "brief_characters": 66
+  },
+  "console_errors": []
+}

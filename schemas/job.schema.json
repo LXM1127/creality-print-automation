@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/creality-print-automation/job.schema.json",
+  "title": "Creality Print automation job",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "job_id",
+    "source",
+    "source_sha256",
+    "created_at",
+    "revisions",
+    "next_version",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "job_id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "revisions": {
+      "type": "array"
+    },
+    "next_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "type": "string"
+    },
+    "cumulative_overrides": {
+      "type": "object"
+    },
+    "approved_risk_token": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "environment": {
+      "type": "object"
+    },
+    "version_binding": {
+      "type": "object"
+    },
+    "probe": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "metadata_policy": {
+      "enum": [
+        "generated",
+        "preserved"
+      ]
+    },
+    "visual_review": {
+      "type": "object"
+    }
+  }
+}
+

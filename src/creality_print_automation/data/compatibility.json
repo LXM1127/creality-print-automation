@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "family": "Creality Print",
+  "supported_major": 7,
+  "reviewed_at": "2026-11-16",
+  "rules": [
+    {
+      "id": "verified-7.2.2",
+      "min": "7.2.2",
+      "max_exclusive": "7.2.3",
+      "status": "verified",
+      "require_probe": false,
+      "verified_at": "2026-11-16",
+      "evidence": [
+        "Existing project, STL, OBJ, STEP, revision, probe, and G-code integration tests passed with 7.2.2.5483 on Windows 11.",
+        "Installer CrealityPrint_7.2.2.5483_Release.exe SHA-256: d33fe413b48cb5bc16a2a05e57f2be55632c0fe4ebef1c8ec6c8859b348c4a1c"
+      ]
+    },
+    {
+      "id": "experimental-7.x",
+      "min": "7.0.0",
+      "max_exclusive": "8.0.0",
+      "status": "experimental",
+      "require_probe": true,
+      "evidence": []
+    }
+  ]
+}

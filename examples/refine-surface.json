@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "overrides": {
+    "sparse_infill_density": "20%",
+    "support_type": "tree(auto)",
+    "outer_wall_speed": "80"
+  },
+  "assumptions": [
+    "This revision prioritizes surface finish over maximum load-bearing capacity.",
+    "The support decision remains enabled because the model has isolated downward-facing geometry."
+  ],
+  "decision_summary": [
+    "Switched to tree supports to reduce broad contact area.",
+    "Reduced sparse infill from 30% to 20% for a better appearance-to-strength balance.",
+    "Slowed the outer wall to improve visible surface quality."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/creality-print-automation/visual-review.schema.json",
+  "title": "Model visual review",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "status",
+    "basic_class",
+    "reasons",
+    "images"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "status": {
+      "enum": [
+        "skipped",
+        "required"
+      ]
+    },
+    "basic_class": {
+      "type": "string"
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "metrics": {
+      "type": "object"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256",
+          "width",
+          "height"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "width": {
+            "type": "integer"
+          },
+          "height": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "review_token": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "algorithm_candidate": {
+      "type": "string"
+    },
+    "original_candidate": {
+      "type": "string"
+    },
+    "decision_note": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "orientation_mode": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "creality-print-automation"
+version = "0.9.0"
+description = "Adaptive, orientation-aware Creality Print 3MF/STL/OBJ/STEP automation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Creality Print Automation contributors" }
+]
+keywords = ["creality", "3d-printing", "3mf", "slicer", "codex-skill"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Win32 (MS Windows)",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "Pillow>=10",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "ruff>=0.8",
+]
+mesh = [
+    "lib3mf>=2.4",
+]
+step = [
+    "cadquery-ocp>=7.8",
+]
+demo = [
+    "playwright>=1.50",
+]
+
+[project.scripts]
+crprint-auto = "creality_print_automation.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/creality_print_automation"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "integration: requires a real Creality Print installation",
+]
+

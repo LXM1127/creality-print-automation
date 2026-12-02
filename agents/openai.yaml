@@ -1,0 +1,5 @@
+interface:
+  display_name: "Creality Print Automation"
+  short_description: "Analyze models and auto-configure Creality Print 7.x jobs"
+  brand_color: "#00A86B"
+  default_prompt: "Use $creality-print-automation to analyze this model and produce a validated Creality Print project and G-code."

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/creality-print-automation/validation-report.schema.json",
+  "title": "Creality Print validation report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "issues",
+    "checks"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "pass",
+        "warning",
+        "blocked"
+      ]
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "severity",
+          "code",
+          "message"
+        ],
+        "properties": {
+          "severity": {
+            "enum": [
+              "warning",
+              "error"
+            ]
+          },
+          "code": {
+            "type": "string"
+          },
+          "message": {
+            "type": "string"
+          },
+          "key": {
+            "type": "string"
+          },
+          "details": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "checks": {
+      "type": "object"
+    }
+  }
+}
+
